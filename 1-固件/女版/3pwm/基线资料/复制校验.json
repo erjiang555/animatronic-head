@@ -1,0 +1,633 @@
+{
+  "source": "C:\\Users\\yjw45\\Documents\\ChatGPT\\3软件\\upper-eyelids5-20261116\\firmware",
+  "destination": "C:\\Users\\yjw45\\Desktop\\仿生人头\\4_fw\\3pwm",
+  "base_version": "2026.11.16.1",
+  "copied_at": "2026-11-26T16:54:24+08:00",
+  "copied_files": 155,
+  "all_files_hash_verified": true,
+  "project_relative_paths_verified": true,
+  "female_calibration_applied": false,
+  "device_programmed_by_copy": false,
+  "files": [
+    {
+      "file": "打哈欠动作.md",
+      "sha256": "1B6A6ADAD78BD388437F84E2703BF3546170CABD992F59B5ADB2138AE12F0F13"
+    },
+    {
+      "file": "大笑动作.md",
+      "sha256": "20FE3F732D87D5C2AB6935817884414A32E01658FA2CCEB9D1AFC2EC1736B7F6"
+    },
+    {
+      "file": "大笑轻眯眼.md",
+      "sha256": "547213D1B91F0E4B61D9B6718FE8802D3F7CB26241FFA7528F9C8BA2CDFAB481"
+    },
+    {
+      "file": "哈欠眉毛10度.md",
+      "sha256": "3FE96C83244763F11E1C0DCAD13C1777745556363DD41748B03D795CD30D7F42"
+    },
+    {
+      "file": "哈欠轻微错峰.md",
+      "sha256": "4FECD23C992ACDF746067C0CA739D34E426E6C9CF133FF139B6A05ED9AEAC0CA"
+    },
+    {
+      "file": "哈欠颧骨40度.md",
+      "sha256": "B809FEE77413EE186C9A6C076F0002C566C7EE287C36148D579DF5D331FE6E7E"
+    },
+    {
+      "file": "哈欠颧骨60度.md",
+      "sha256": "CEEDDEFF265EA16119C15AE1E669A20EBB3E1932E532BA40E21F03811E83848D"
+    },
+    {
+      "file": "哈欠颧骨先行.md",
+      "sha256": "16208234337E0BE6EEA337E6336CF8498ED72A1658F974D989AAD3D4CE724207"
+    },
+    {
+      "file": "哈欠先抬眉.md",
+      "sha256": "1B6A6ADAD78BD388437F84E2703BF3546170CABD992F59B5ADB2138AE12F0F13"
+    },
+    {
+      "file": "哈欠增强颤唇.md",
+      "sha256": "353477783D1B3FEFE21E0AFBCE662AAAAEC4176B80B0FD47331CA293875BEE47"
+    },
+    {
+      "file": "哈欠嘴唇与收尾联动.md",
+      "sha256": "99F14F8469DE67A2DB11BF98763CF406C27F4FBA81BF043F60FCEEC7345F4446"
+    },
+    {
+      "file": "惊讶动作.md",
+      "sha256": "E6EB371DF8C0ACC9CF85F516AB0BE363E187EF7FA353E2F7AFF657CAEC1EF560"
+    },
+    {
+      "file": "眉心25度.md",
+      "sha256": "091792618EB881738C471862EDC459A4D52E7F22D8D09DE4E770C7FD066D2966"
+    },
+    {
+      "file": "上眼皮睁大5度.md",
+      "sha256": "72B9B0E505489AFE7F2A4BA0F2D88F0F80A3ED72F4B29D854263992F0F83C2AE"
+    },
+    {
+      "file": "上嘴唇说话幅度.md",
+      "sha256": "5A4FBD23F937B5D461BCE67A47E4B19DBAF85F4CECFAF552988B5B1A312DBDBD"
+    },
+    {
+      "file": "说话动作调整.md",
+      "sha256": "065F0D587C86D8F4AB5E0681B91C13D8310EE777BBC2279D164FED4EAFD1D27D"
+    },
+    {
+      "file": "统一指令协议V2.md",
+      "sha256": "3F6189E7A845BAB181F24197121A558C0352E8C3DE07162EC08F70495880BF35"
+    },
+    {
+      "file": "微笑动作.md",
+      "sha256": "77F5B18359A8E0D346CC7992AE8B37B127DF1B5491754211FCD9EEB88B24D39C"
+    },
+    {
+      "file": "眼球初始化与双排入口.md",
+      "sha256": "1A12C59249E6DD2E79F70280FD3AA69599C1421CBD1BA78231936E489EDE1509"
+    },
+    {
+      "file": "眼球双轴滑块.md",
+      "sha256": "E68146531CCD06D8578ECA7DE5DA5853C42C6E17ABE6E5B8FBFBEAF95891B809"
+    },
+    {
+      "file": "眨眼示意动作.md",
+      "sha256": "E56CF6909DC6446ED044CC5EF0BB7A497832424010D7F771639F3DD17B7B387B"
+    },
+    {
+      "file": "build_serial.ps1",
+      "sha256": "AA2181447AA5F4C053D617441E9F277CA90ABE1D07B588A13FABB5403D81DC5D"
+    },
+    {
+      "file": "build.ps1",
+      "sha256": "26E99057C6170202CFFB8A14CFA29AEA2CCC439108101B46083745AECDB587BC"
+    },
+    {
+      "file": "PCA9685_CH15_Test.uvoptx",
+      "sha256": "80D112347C451F8C29BCD001E51565FDC7079E58C6793E83E0F7D68238FFD10A"
+    },
+    {
+      "file": "PCA9685_CH15_Test.uvprojx",
+      "sha256": "D9A0DD41BB33169C69D0194B90671557249DEDA3230C06FC59265BABBE63DC00"
+    },
+    {
+      "file": "README.md",
+      "sha256": "263D44249BD0577D61116FA93A82C923B907E0FA8816E3A08153265AD2239A7B"
+    },
+    {
+      "file": "Core\\Inc\\pca9685_board.h",
+      "sha256": "6AE72ADD32CB2AA1888DBA1C531E329DCA2EAFD5BB02D235BFBF893FFDA85219"
+    },
+    {
+      "file": "Core\\Inc\\pca9685.h",
+      "sha256": "9F75F620F7BDADE1F0963949F2A915124CAD1BE18FA7171085BD6B3A4F41DED5"
+    },
+    {
+      "file": "Core\\Inc\\serial_command.h",
+      "sha256": "CD16874ACCCBC4A5CEBE9B5B78DBBC0CCA37B73BE40C480AD752FD7F4DB61E21"
+    },
+    {
+      "file": "Core\\Inc\\stm32f1xx_hal_conf.h",
+      "sha256": "2CFAD5DE7D1EF719F1C780EA2B1C2B6C7888E55BB15120367F35445E9CB8FCB1"
+    },
+    {
+      "file": "Core\\Src\\main.c",
+      "sha256": "1D8AE0030DB9A96A1276F7B02FE44703229BC8C81CCACAC589A26FAB1FAEA4BA"
+    },
+    {
+      "file": "Core\\Src\\pca9685_board.c",
+      "sha256": "11C266EE1809118AB3270E47677CF27EFD28CEE2B2808CD02543635175FA6FCA"
+    },
+    {
+      "file": "Core\\Src\\pca9685.c",
+      "sha256": "5E57F3AB6163FB3889EFFEE736C94F2F2E8DC5E5672C052011FF15413A3F380A"
+    },
+    {
+      "file": "Core\\Src\\serial_command.c",
+      "sha256": "59A81C0670A14F2FB521E4C96FA2DEA4DC18B97EE90072AA7AE3AE22B0A2024A"
+    },
+    {
+      "file": "Core\\Src\\system_stm32f1xx.c",
+      "sha256": "6D73104F1F3C9835F5E1A2B53EF59C98B5015675ACDC09124D55AC9FE42DEE79"
+    },
+    {
+      "file": "Drivers\\CMSIS\\LICENSE.txt",
+      "sha256": "E03BA41D7FAB20700769FE4118BAB50D800CB74F990353A05D2F5FFF1C228363"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Device\\ST\\STM32F1xx\\LICENSE.txt",
+      "sha256": "B616EF9C1AE02A5DA902BC4A3EFB48A8A3170308B30FC09BFDA77BA712F49F95"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Device\\ST\\STM32F1xx\\Include\\stm32f103xe.h",
+      "sha256": "DAF857CFF31019C101C0E815A27DF07C7A5B67B01C2A0360661EE5686D1BB713"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Device\\ST\\STM32F1xx\\Include\\stm32f1xx.h",
+      "sha256": "65E7D272BDC9FFC9E1A6682C20D9F2A1073F3E76B05264F247CBE57987331A07"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Device\\ST\\STM32F1xx\\Include\\system_stm32f1xx.h",
+      "sha256": "8B48FF3463B1C01394BD82E40154B73A288D275E2437923662B40061E88D4A92"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\cmsis_armcc.h",
+      "sha256": "57B8D88CD03152F60BF74DE0149EC979AE20210D86AB06E837AA69C66F27D615"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\cmsis_armclang.h",
+      "sha256": "DA29DBAD3CF27F6C86437AF6BD0B302E105210742AD7A602BEA51B104F1661C9"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\cmsis_compiler.h",
+      "sha256": "CD3CBD1C771A5252827A14C75A12E7ED975F76B9FC1577D53A74BA0E7C1AF6C3"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\cmsis_gcc.h",
+      "sha256": "8C16D51F7884A9FC07C5CBE6F2BCD24E5E092DDC519F71D36740C2D2E2FF6A27"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\cmsis_iccarm.h",
+      "sha256": "A600765888C69EE60CD2D01D77356902D4AE5FA98AA7E1D73703663C96B7F87A"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\cmsis_version.h",
+      "sha256": "280B9FC8739AEFA878D47E68D7ADBD4908A15F98EC193CDBA1A4B514133F5C34"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_armv8mbl.h",
+      "sha256": "220D90F3F99126E656C31C32F099FF766B32CF487F7DD77388E4C9A78E1898C8"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_armv8mml.h",
+      "sha256": "825A8799D71F3FA29690B1597DFC2DFB660B103D44E20B8185F26B4F3B4FFDF0"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_cm0.h",
+      "sha256": "1BEAA04C859225F75142D055E9C5DACFC9AC1D88C82934177F745B9C5F3F4094"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_cm0plus.h",
+      "sha256": "C953256E1C1B1CD6ACCBBFCA5D47C09A9B0534F3147B125E17E59C0AE6C30ED7"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_cm1.h",
+      "sha256": "460281028A261740CD5EC86840BED01C480D70BA5B54A0F9938D4CEFADFD486B"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_cm23.h",
+      "sha256": "6303EFEC943CA0F9ECCDAB8FC39200D6F95DC943D4051198E0D49F24395028A5"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_cm3.h",
+      "sha256": "368296087A925CF78133D27E0854D748605441915E0F4FECE93F2F97EEA68ADB"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_cm33.h",
+      "sha256": "7F1B6A76B119E1E1680F756DA897929F63D98133442C5115678AF60ADF20F1A8"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_cm4.h",
+      "sha256": "738DFF259C25E68ED2529BAF425315D8DAE1AF5DAC6C11B66BFDEF82E78E86C9"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_cm7.h",
+      "sha256": "6B75E3BEF1EB81E0D3E2C311AD26FCDBAC4CDE2CD3462A62B81A23F6AEC0E55F"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_sc000.h",
+      "sha256": "D1528D13FBF91DA620EF977E99802D83DED093C0521C04CAD128DA23E3001524"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\core_sc300.h",
+      "sha256": "FA514EA0CF5327B0523C2BDFEBFB76FD2E69F972E5F60FBFB94ADE56B31C722B"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\mpu_armv7.h",
+      "sha256": "B0B6DA4EC744B5F547A94E60E24B0A6FF6BB7307D3F81A83D0B7C3A64DC29326"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\mpu_armv8.h",
+      "sha256": "8280A1D4D3D25F60CDC05B84718CF504F02B7265FC3B7C5790CB29CD7DCF116C"
+    },
+    {
+      "file": "Drivers\\CMSIS\\Include\\tz_context.h",
+      "sha256": "7FCC21FC190F6FD970390E9CAAA6A86D72FD10F9EDF4EFAB36F12AECF1A8BAA0"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\LICENSE.txt",
+      "sha256": "D5A162F3EAF2B7B6762F00700017CAE5695EBBDCE7932FEAD8316448BAAFD9C1"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_cortex.h",
+      "sha256": "EEDB42E4F4F197CEC250E18FAA1A32711019C72DDEC956FBC7596032F5228315"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_def.h",
+      "sha256": "DCC6DB49AEB887D662D15C1C32E4DCA10B76B40C33A84A1059D547159EBEAC4D"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_dma_ex.h",
+      "sha256": "231BBEBF3511E3AC40BABED7B42BC6C279A77B699BB28D1C57D53C4868214C41"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_dma.h",
+      "sha256": "34C7ACD9BFD2F72CD08DB6653484917C7CE6B5EC5EBC0D1D5F49C9ADE9148E50"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_flash_ex.h",
+      "sha256": "97A07EF38D87CC332FD30011A68E02725E112163F13259210E0F4A7F39476E98"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_flash.h",
+      "sha256": "2507E53DAB0C8340E4D8189929A46F34D25B059BDAA639CF1C754F186F240245"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_gpio_ex.h",
+      "sha256": "769EB507539209EC99906CB586E60C760C96FFCEDE2754E5C43717404E3F18DE"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_gpio.h",
+      "sha256": "3AE8AC366A2A55952FC4BADA166E88F6D15FB884492048191F267F79FFA73D44"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_i2c.h",
+      "sha256": "FFC3F56F746113BAB72283E016999760DA95384D815E5E7DD8899CB551C0C84A"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_pwr.h",
+      "sha256": "65B32570744F35CEA1AFAA080709BF0B9EE1AE637BD9DC6F03647B235E8B91A7"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_rcc_ex.h",
+      "sha256": "FA0D67A0BF02D81DF5F6B96247D30AEE26BC97EBF4D6B2BE872B60FC7CA0851C"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_rcc.h",
+      "sha256": "71DA2AE8862651D9CE72DAD10C1D649CEB7F7BADC5317B64E87449597ADD78A2"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_tim_ex.h",
+      "sha256": "0A923547D8A6B89D4060F7E4A18602CAF393CA86A54E32452FCB8042959AC667"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_tim.h",
+      "sha256": "19BE00FA49F1B73C565461747458A72F0953BAD8DABF297F5A563CBFEDED2DF7"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_uart.h",
+      "sha256": "8E75EA51307D1FCAE4E06CCD1189EC325059CF8E36E18E501BC064B142D7AAA0"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal.h",
+      "sha256": "701749189012D2BDA33A629F2BAF420B8A870B517B74EF43DC4311740BEB804A"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Inc\\Legacy\\stm32_hal_legacy.h",
+      "sha256": "9BFD2B97037977881AB92615AC8CD224241D458BE4C2BA12A83C543CFFB6DB80"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_cortex.c",
+      "sha256": "024427C57B2F4413FE95806FB5E91B3703093D9B132F4976BD9A1525989F6E23"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_dma.c",
+      "sha256": "0662E01264BE0233A4F8F2206DADF1C223CAA17FD54C3B0E2D4A1AE771BD9C2B"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash_ex.c",
+      "sha256": "B746471B45111F8A52F210A4375819BCA8D91150FB82A0736F7711E7683CDF69"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash.c",
+      "sha256": "EE943847B1C8BA91BDD6BBD16A31BC3EF1704D3DBD4E072AA88E1F6003729185"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio_ex.c",
+      "sha256": "5EC9F22DE1B3EE82E8437B3BA52725F8F031CF9075848582A0A297D4D1176450"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio.c",
+      "sha256": "A2E12792C9D49EECDC567AB9FC1A49ED90723007F9579B702C28960DFD83E121"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_i2c.c",
+      "sha256": "BEB83CFBCBFED8CE30D58F810B3510DFAAB584DDB5468C1D0E852B343B98EB9C"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_pwr.c",
+      "sha256": "EBACEA8F41A177A467CF90344705F84F60FE60747ED86524D56E0C3DEA7083F4"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc_ex.c",
+      "sha256": "EB7503A6A1F0B7BFD7488BD851AE3CAC2B88194F344847C74E0A15E563B41DB1"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc.c",
+      "sha256": "5316062F62EA8B049B49F8E3D78102BA5DDD744ED975E1E627CF826CBAB9E501"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim_ex.c",
+      "sha256": "1AE925A511DFF8687C54E0AE008D2032BE2B813FB2A293A4365B005B21B815F5"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim.c",
+      "sha256": "B53EB73AEAD450734C5160533CD54BB3F36EA2EB55E85B460673BBE60B0B5AB4"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_uart.c",
+      "sha256": "12921C287574A4EB75AA2B71A2E590963B4F869A3B05E1532D495390412DF3B8"
+    },
+    {
+      "file": "Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal.c",
+      "sha256": "6650FCFA559DCA126B91C6C0F576E3DEC25DDB26811C55E294CBCC01888A85EC"
+    },
+    {
+      "file": "Listings\\PCA9685_CH15_Test.map",
+      "sha256": "E54ADEDD0B6B0659A2C921A0B3260DA24B780A74CBC0C1850E0F77976FF5D9F4"
+    },
+    {
+      "file": "Objects\\build.log",
+      "sha256": "CD2BE6BCAC832AD6A643990949F28A86FAFC17F4C947D43847308440E6A052A0"
+    },
+    {
+      "file": "Objects\\laugh_verification.json",
+      "sha256": "4EF6173CCEDD921716CA7E78ABE218E038D4A7AD41606A4774B34FF87B64FBCA"
+    },
+    {
+      "file": "Objects\\main.o",
+      "sha256": "B2C43AA7C397999D515E18E97462EEAF3A8B606915A092242E41DE1555446E86"
+    },
+    {
+      "file": "Objects\\pca9685_board.o",
+      "sha256": "1315EB66B513D22E8AA653FF1FBF025BA7BE20F703C1F52F6B71BD13D7C9BBE0"
+    },
+    {
+      "file": "Objects\\PCA9685_CH15_Test.axf",
+      "sha256": "2600E09B3C845C641647FA8E516FCE8FCDB5EC112CD428D6265B6BCAE7237408"
+    },
+    {
+      "file": "Objects\\PCA9685_CH15_Test.bin",
+      "sha256": "1FC3AF81D244ECBD735B2BF1D067C9FD443E9DDD422C363979D45D7DD048DCFB"
+    },
+    {
+      "file": "Objects\\PCA9685_CH15_Test.hex",
+      "sha256": "0074158C0A498D900D018240E6B0EF1A3EAE93B192F433BA25DEEA04A206F247"
+    },
+    {
+      "file": "Objects\\PCA9685_CH15_Test.sct",
+      "sha256": "0B6C437F7CA897F548E67FBB98376F99257CF97A43C57E779B9BF9294FD655F2"
+    },
+    {
+      "file": "Objects\\pca9685.o",
+      "sha256": "2E9E766D2F955636551A29AA65990CDFBF149067E67653FD266E7B344B5D6CDA"
+    },
+    {
+      "file": "Objects\\protocol_v2_verification.json",
+      "sha256": "8B698A8C479B36D23339B8AD1A073DF4730DFD76A7E1A4FB67D81B857EBC2FEF"
+    },
+    {
+      "file": "Objects\\serial_command.o",
+      "sha256": "E9C66F5E5211F346FEAF4F77AF043745B02AB909464240F4F96782D9C33C4696"
+    },
+    {
+      "file": "Objects\\startup_stm32f103xe.o",
+      "sha256": "F52899D245FC1E4E9670138D848167467A21B58624B48E6458A7734DE4C1096A"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_cortex.o",
+      "sha256": "6C2C121ED402149BFE2A61EE982B328412748DC8CC056367D69AA9DA8A67219A"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_dma.o",
+      "sha256": "CFAADB75E9E1961F68D3689AFA1156508ABAE1C5F3D72C75C61AA4430736AFAB"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_flash_ex.o",
+      "sha256": "DE693BD13D151D9FB3FC93B51E88A2636E19E6B6DC61ED592BD6FE0CABA2A781"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_flash.o",
+      "sha256": "C1BDACFDC7B616E90E27860950E11D1F2EC4AC3F1F87119905169DCC5B943DA7"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_gpio_ex.o",
+      "sha256": "0DD377798CDF80262144588EEC5133CD5DC22655577DF43174A9C3FAC5F47C65"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_gpio.o",
+      "sha256": "66ABC774AA7CD44C3DEB839CAC10802315E809061CD66CB70FB5EE459ABCE47E"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_i2c.o",
+      "sha256": "73873F49CE09AF01B24F5172CA13F9DE6EE2024170A1956BC23093199498F515"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_pwr.o",
+      "sha256": "7E1C370852CE5D539A75A7DEB0CA5EE38A730A905937B208713A9FF2FFA94D32"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_rcc_ex.o",
+      "sha256": "D820CA1E2C752B0843C63202BD5475CDD446BF8DAAAA0403172510B89A28196D"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_rcc.o",
+      "sha256": "1E2FC99C1550D33EDD922E29CDF9DF5BE327F156C34F1A01FE61DA0806E4BB6F"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal_uart.o",
+      "sha256": "80FBAE8A820F1F0D3A706A6136726FF3B9F3CC8F6F19F82EA034F3DDFCA1AB6B"
+    },
+    {
+      "file": "Objects\\stm32f1xx_hal.o",
+      "sha256": "C07C999A96BCD01A4FFC95CC5342AC73222CEBBA563C74E1A7CC879330AE0FD1"
+    },
+    {
+      "file": "Objects\\surprise_verification.json",
+      "sha256": "FD8F5AFDD3CB553B504F2372DE3F5997A0AE1B35B5AA90B80F6359317C747D29"
+    },
+    {
+      "file": "Objects\\system_stm32f1xx.o",
+      "sha256": "A0B09057EF6DED399636DDAE20D01A85E19631527E877B33E8650BB76CA089B8"
+    },
+    {
+      "file": "Objects\\verification-symbols.txt",
+      "sha256": "E32E0F6B71541B243940B756C0D3F27E7B99DB60D9529C78A68B6F2B0D50B7E7"
+    },
+    {
+      "file": "Objects\\wink_verification.json",
+      "sha256": "05FB07732BDC3F813FAE6A25B906E82135EB6892CF3A6E0CC58CAB754F5386BD"
+    },
+    {
+      "file": "Objects\\yawn_verification.json",
+      "sha256": "21D3972B7903094A1E98AD5FF702285FC3475510549EBB848FA1DD83E8616BF9"
+    },
+    {
+      "file": "Startup\\startup_stm32f103xe.s",
+      "sha256": "757BFF058606EEF302A543DD844292458136A5B7EA41D1129B908969F0C4756B"
+    },
+    {
+      "file": "Tests\\firmware_emulator.py",
+      "sha256": "F7B7F8EC8C26EC5B9A5016855CCEAE6AFAA0D2C5EB9E0309B6E6AF979869E5D7"
+    },
+    {
+      "file": "Tests\\inspect_lead.py",
+      "sha256": "4079AE51CC7FC7577BB548653EB92505BB18FFAAB665306F20C8AD4539C2990B"
+    },
+    {
+      "file": "Tests\\verify_brow_global_limit.py",
+      "sha256": "B48CD6F7A0BC3219201497414AA35FB93CF98F35E41EF4857A5A4FA497EFC78B"
+    },
+    {
+      "file": "Tests\\verify_eye_sliders.py",
+      "sha256": "65AD438665AD0C8442C78BCCC7D418D38004D8C101023D06D33208C6CBD1F56D"
+    },
+    {
+      "file": "Tests\\verify_eyelid_open.py",
+      "sha256": "80ED34F3AD45887F9FD9671C8B491D928C4F9CE4B55FE37617659AD3F59BCD02"
+    },
+    {
+      "file": "Tests\\verify_laugh.py",
+      "sha256": "DA97897B217D56BA6168C5BC518B1863AD4DC511F1410FFA40A3084AB0AC3B1F"
+    },
+    {
+      "file": "Tests\\verify_protocol_v2.py",
+      "sha256": "FB250A02925F7A3C0515C744D8A38DA4CD0E6FBBDB8E3CC63818D50D2E1760C4"
+    },
+    {
+      "file": "Tests\\verify_smile.py",
+      "sha256": "CE1477172DA9C9E7BA62042307AEEFBC2DC5AC83F2B59D12DCE629DCA6620DD1"
+    },
+    {
+      "file": "Tests\\verify_speech_natural.py",
+      "sha256": "1BB3113508DA9606E5615225197DAE441DB45282C94D77A1A99BE9624AA484E3"
+    },
+    {
+      "file": "Tests\\verify_surprise.py",
+      "sha256": "52FF8DFECA82C1CAD3419F418EDFB7F07D5427F56A5E774A5A0CB9A2E14CC2C0"
+    },
+    {
+      "file": "Tests\\verify_wink.py",
+      "sha256": "86B0873B46B06DBC594B82CF928858324474BCC63543E9EE01C476CDC8A13365"
+    },
+    {
+      "file": "Tests\\verify_yawn_sequence.py",
+      "sha256": "B57565237B166B656536C8553B8E8CCF5FF1A7776635A7DDD10DACAD8A5CF242"
+    },
+    {
+      "file": "Tests\\verify_yawn.py",
+      "sha256": "1D9C3361C0FCAE0A6142837CC667062969BF3584710AFF74DFF71A6F2D76B183"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\README.md",
+      "sha256": "78AA8C79308703FD742418B35A821F501D2CFA8331AAC502AB02237716173C11"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_blink_command.py",
+      "sha256": "964B7A22E04744192915EBCC7283B344BAFF8B2BB145EE7A058AC22AA174F4C2"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_brow_sliders.py",
+      "sha256": "AC514318FF8ACD9C5F46E7D4E3EE6C0877D006EEFC93AE99AFEF749953D65542"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_cheek_slider.py",
+      "sha256": "37902EA4E5657A527598B97F2668B1F3A6AF1A8197618248D74327920C3984F1"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_cheek_smile.py",
+      "sha256": "F95A6848CDB7ABBDF971B2049CF665F43BF6DE5EFA38B70A469068D8F53EFDD8"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_command_map.py",
+      "sha256": "FFABDB0E93E5072D4EA06728255394A5ADEAC7EB6540EC07A3304C60506969D3"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_firmware.py",
+      "sha256": "FE2B4326ABBE0363FAC763E1906A573EE9C8D01A67E69558907BDC3F37387156"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_jaw_slider.py",
+      "sha256": "0AEB3A8B7DEB4A41E06B820CF6F3E2CB861E1B7045D99A6C885F5A782B2CAC7F"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_lower_lip.py",
+      "sha256": "F89360697431707DB42B87070E3BFAC02FB4A2FADE6C4BD9E7363D9492296381"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_mouth_corners.py",
+      "sha256": "931EFE20B7C65D30A27628B63BD2B4D2ED28B97A288D3EB0B7E4C6AF37F5678C"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_mouth_lift.py",
+      "sha256": "249F1DF0C6669369159FF842C73A9337D0ED44A3CD896A0EBBE27B37668C4316"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_mouth_pull.py",
+      "sha256": "30560900AEFA52477AD454E9CCA689A140EE66F10C20ECB2C8FB4BD969AF2154"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_outer_brows.py",
+      "sha256": "858EE7845ECD3AF50643D82DBCF943AB177A268E945B1957D87ECEAC7D47BB54"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_pwm17.py",
+      "sha256": "A37080FB1C3A250881606DF3A09EBA0F4D598401A4D296CC9D196679DC2BA983"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_speech_micro.py",
+      "sha256": "4CF32BFB5413274A26E02FD3C0F0A347586FB8EBF9F2D7FC6E1C7C455BB0452D"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_teeth.py",
+      "sha256": "5C3E17DD807210514DBB92264223505C8C671020CDBF584197EAA397C2D6E5CB"
+    },
+    {
+      "file": "Tests\\legacy_protocol_v1\\verify_uart_buffer.py",
+      "sha256": "18F84A7A62B141885CFB1C997B4819FD8BBE50A877B3CA1352C3E13C9E4DEB8A"
+    },
+    {
+      "file": "Tests\\__pycache__\\firmware_emulator.cpython-312.pyc",
+      "sha256": "F99D7A0B7C79F7BE4303C5C80A20A4F9BCB96507C1D1A4E218643109B62DC158"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# 固件、读回镜像和协议表保持原始字节
+*.hex -text
+*.bin binary
+*.axf binary
+*.xlsx binary
