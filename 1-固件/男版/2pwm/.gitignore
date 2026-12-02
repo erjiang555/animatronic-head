@@ -1,0 +1,11 @@
+# 编译产物：保留导入时的烧录文件和仿真所需 AXF
+/Objects/*
+!/Objects/PCA9685_CH15_Test.hex
+!/Objects/PCA9685_CH15_Test.bin
+!/Objects/PCA9685_CH15_Test.axf
+/Listings/
+
+# Python 缓存与 Keil 个人界面配置
+__pycache__/
+*.py[cod]
+*.uvguix.*

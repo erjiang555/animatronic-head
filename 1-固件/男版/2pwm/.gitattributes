@@ -1,0 +1,4 @@
+# 固件和调试镜像保持原始字节，SHA-256 不受换行转换影响
+/Objects/PCA9685_CH15_Test.hex -text
+/Objects/PCA9685_CH15_Test.bin binary
+/Objects/PCA9685_CH15_Test.axf binary
