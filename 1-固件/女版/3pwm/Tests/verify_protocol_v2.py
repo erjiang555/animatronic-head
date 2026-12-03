@@ -1,9 +1,9 @@
 """Production ARM protocol2 mapping, decimal targets, strict framing and faults."""
 from firmware_emulator import *
 from itertools import product
-HOME={1:0,2:44,3:70,4:64,5:84,7:7.2,9:135,10:30,11:80,12:0,13:0,14:0,15:180,16:180,17:85,18:95,19:90,21:0,22:0,23:180,24:180,25:90,26:175,27:5}
-STARTUP={**HOME,25:95}
-TARGETS={10:{},11:{1:0,2:44,3:70,4:64},12:{1:62,2:67,3:28,4:35},20:{9:100,10:65,11:50,12:30},21:{9:135,10:30,11:80,12:0},22:{9:100,10:65},23:{9:135,10:30},24:{11:50,12:30},25:{11:80,12:0},30:{13:60,15:120},31:{13:0,15:180},32:{14:30,16:155},33:{14:0,16:180},40:{7:15.2},41:{7:7.2},42:{7:7.2},50:{17:115,18:61.7,19:70},51:{17:85,18:95,19:90},60:{25:145,26:135,27:38},61:{25:90,26:175,27:5},70:{21:20,22:50,23:160,24:130},71:{21:0,22:0,23:180,24:180},72:{21:50,22:20,23:130,24:160},80:{c:HOME[c] for c in (7,17,18,19,25,26,27)},81:{c:HOME[c] for c in (7,17,18,19,25,26,27)},98:{},99:HOME}
+HOME={1:0,2:44,3:70,4:64,5:84,7:7.2,9:135,10:30,11:80,12:0,13:0,14:0,15:180,16:180,17:85,18:95,19:90,21:0,22:0,23:180,24:180,25:95,26:175,27:5}
+STARTUP=HOME.copy()
+TARGETS={10:{},11:{1:0,2:44,3:70,4:64},12:{1:62,2:67,3:28,4:35},20:{9:100,10:65,11:50,12:30},21:{9:135,10:30,11:80,12:0},22:{9:100,10:65},23:{9:135,10:30},24:{11:50,12:30},25:{11:80,12:0},30:{13:60,15:120},31:{13:0,15:180},32:{14:30,16:155},33:{14:0,16:180},40:{7:15.2},41:{7:7.2},42:{7:7.2},50:{17:115,18:61.7,19:70},51:{17:85,18:95,19:90},60:{25:145,26:135,27:38},61:{25:95,26:175,27:5},70:{21:20,22:50,23:160,24:130},71:{21:0,22:0,23:180,24:180},72:{21:50,22:20,23:130,24:160},80:{c:HOME[c] for c in (7,17,18,19,25,26,27)},81:{c:HOME[c] for c in (7,17,18,19,25,26,27)},98:{},99:HOME}
 def us(angle):return 500+(round(angle*10)*2000+900)//1800
 def pulse(m,ch):return m.var('g_pca9685_ch%d_pulse_us'%(ch-1) if ch<=16 else 'g_pca9685_pwm%d_pulse_us'%ch)
 def tick(m,ms):m.service(ms);m.call('SerialCommand_ReportCompletions')
@@ -18,14 +18,14 @@ m=fresh();check('PWM25 startup is95deg and other channels keep calibrated positi
 m.send('\r\n\n\r\n');check('empty line separators are inert',m.tx==[] and m.var('g_serial_command_count')==0)
 for code in (90,91):
     n=m.transfers;m.send(f'{code}\r\n');check('read-only query '+str(code),m.transfers==n and m.tx[-1].startswith(f'{code} '))
-check('protocol version2',m.tx[0]=='90 INFO PROTOCOL=2 FW=20261203.1\r\n')
+check('protocol version2',m.tx[0]=='90 INFO PROTOCOL=2 FW=20261203.2\r\n')
 for code,targets in TARGETS.items():
     m=fresh();m.send(f'{code}\r\n');check('new code acknowledged '+str(code),m.tx[0]==f'{code} ACK\r\n')
     finish(m,20000 if code==80 else 6000 if code==42 else 1400)
     check('new code completed '+str(code),m.tx[-1]==f'{code} DONE\r\n')
     check('new code exact targets '+str(code),all(pulse(m,ch)==us(a) for ch,a in targets.items()))
     unaffected=set(HOME)-set(targets)-({1,2,3,4} if code==10 else set())
-    check('unrelated positions retained '+str(code),all(pulse(m,ch)==us(HOME[ch] if ch==25 and code in (60,61,80,81,84,85,86,87,88,89,99) else STARTUP[ch]) for ch in unaffected))
+    check('unrelated positions retained '+str(code),all(pulse(m,ch)==us(STARTUP[ch]) for ch in unaffected))
 
 def targets(code,v):
     x=round(v*10)

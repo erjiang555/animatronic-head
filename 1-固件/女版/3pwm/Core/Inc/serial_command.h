@@ -2,7 +2,7 @@
 #define SERIAL_COMMAND_H
 #include "stm32f1xx_hal.h"
 #define SERIAL_COMMAND_BAUD 115200U
-#define SERIAL_PROTOCOL_INFO "90 INFO PROTOCOL=2 FW=20261203.1\r\n"
+#define SERIAL_PROTOCOL_INFO "90 INFO PROTOCOL=2 FW=20261203.2\r\n"
 /* ASCII NN[,decimal] CRLF. Complete validated lines only; legacy protocol removed. */
 HAL_StatusTypeDef SerialCommand_Init(void);
 void SerialCommand_Poll(void);

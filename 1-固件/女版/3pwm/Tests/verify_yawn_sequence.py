@@ -1,9 +1,9 @@
 """Compiled14s yawn: ordered lip/jaw/eye cycles, endpoints and cancellation."""
 from firmware_emulator import *
 channels=(7,17,18,19,25,26,27,1,2,3,4,9,10,11,12,5,6,13,15,21,22,23,24)
-home=(7.2,85,95,90,90,175,5,0,44,70,64,135,30,80,0,84,150,0,180,0,0,180,180)
-startup=(7.2,85,95,90,95,175,5,0,44,70,64,135,30,80,0,84,150,0,180,0,0,180,180)
-lo=(7.2,85,61.7,70,90,135,5,0,44,28,35,100,30,50,0,84,150,0,120,0,0,130,150)
+home=(7.2,85,95,90,95,175,5,0,44,70,64,135,30,80,0,84,150,0,180,0,0,180,180)
+startup=home
+lo=(7.2,85,61.7,70,95,135,5,0,44,28,35,100,30,50,0,84,150,0,120,0,0,130,150)
 hi=(103,115,95,90,145,175,38,62,67,70,64,135,65,80,30,84,150,60,180,50,30,180,180)
 def us(a):return 500+(round(a*10)*2000+900)//1800
 def pose(m):return tuple(m.var(f'g_pca9685_ch{ch-1}_pulse_us' if ch<=16 else f'g_pca9685_pwm{ch}_pulse_us') for ch in channels)
@@ -58,7 +58,7 @@ for start in (1000,0xffffff80):
         if 7200<=ms<=10200:check('brows do not return until jaw is closed',p[11:15]==tuple(map(us,(100,65,50,30))))
         if 10200<=ms<=11400:check('jaw/lip pulses preserve eyes and cheeks',p[7:11]+p[15:]==(tuple(map(us,home))[7:11]+tuple(map(us,home))[15:]))
         if ms==11400:check('brows home before final blinks',p[11:15]==tuple(map(us,home))[11:15])
-        if ms in (10500,11100):check('jaw held closed during lip flutter',p[:7]==tuple(map(us,(7.2,106,74,76.2,105,160,20))))
+        if ms in (10500,11100):check('jaw held closed during lip flutter',p[:7]==tuple(map(us,(7.2,106,74,76.2,110,160,20))))
         if ms in (10800,11400):check('jaw and lips return together',p[:7]==tuple(map(us,home))[:7])
         if ms>=11400:check('mouth closed through final blinks',p[:7]==tuple(map(us,home))[:7])
         if ms in (11800,12000):check('single blink closed endpoints',p[7:11]==tuple(map(us,(62,67,28,35))))
@@ -70,7 +70,7 @@ for start in (1000,0xffffff80):
     for i,direction in ((4,-1),(5,1),(6,-1)):
         lower=[p[i] for p in samples[360:511]]
         check('lower lip releases monotonically with jaw '+str(i),all(direction*(b-a)>=0 for a,b in zip(lower,lower[1:])))
-    check('lower lip still displaced midway through jaw closure',samples[435][4]>us(90) and samples[435][4]<us(145))
+    check('lower lip still displaced midway through jaw closure',samples[435][4]>us(95) and samples[435][4]<us(145))
     for i,direction in ((19,1),(20,1),(21,-1),(22,-1)):
         opening=[p[i] for p in samples[50:81]]
         closing=[p[i] for p in samples[360:511]]

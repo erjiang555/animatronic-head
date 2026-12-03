@@ -1,8 +1,8 @@
 """Compiled ARM surprise endpoints, timing, interruption and shared-channel faults."""
 from firmware_emulator import *
 channels=(7,17,18,19,25,26,27,1,2,3,4,9,10,11,12,5,6,13,15,21,22,23,24)
-home=(7.2,85,95,90,90,175,5,0,44,70,64,135,30,80,0,84,150,0,180,0,0,180,180)
-peak=(75,85,95,90,90,175,5,0,44,70,64,120,45,60,20,84,150,0,180,0,0,180,180)
+home=(7.2,85,95,90,95,175,5,0,44,70,64,135,30,80,0,84,150,0,180,0,0,180,180)
+peak=(75,85,95,90,95,175,5,0,44,70,64,120,45,60,20,84,150,0,180,0,0,180,180)
 def us(a):return 500+(round(a*10)*2000+900)//1800
 def pose(m):return tuple(m.var(f'g_pca9685_ch{ch-1}_pulse_us' if ch<=16 else f'g_pca9685_pwm{ch}_pulse_us') for ch in channels)
 def tick(m,ms):m.service(ms);m.call('SerialCommand_ReportCompletions')

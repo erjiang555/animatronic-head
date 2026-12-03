@@ -302,9 +302,9 @@ extern volatile uint32_t g_pca9685_brow_slider_completed;
 #define PCA9685_PWM25_CHANNEL        8U
 #define PCA9685_PWM26_CHANNEL        9U
 #define PCA9685_PWM27_CHANNEL        10U
-/* PWM25 powers on at95deg; its restore and expression baseline remain90deg. */
+/* PWM25 powers on and restores at95deg; down target remains145deg. */
 #define PCA9685_PWM25_INITIAL_DEG    95U
-#define PCA9685_PWM25_HOME_DEG       90U
+#define PCA9685_PWM25_HOME_DEG       95U
 #define PCA9685_PWM26_INITIAL_DEG    175U
 #define PCA9685_PWM27_INITIAL_DEG    5U
 #define PCA9685_PWM25_INITIAL_US     PCA9685_EXTRA_PULSE_US(PCA9685_PWM25_INITIAL_DEG)
