@@ -1,0 +1,14 @@
+女版固件工程：2026.12.03.2
+
+下嘴唇中间PWM25（0x41 / CH8）：上电初始化95°，指令60下移145°，指令61和99归位95°。
+行程50°；说话、哈欠、大笑及停止归位使用95°基准。PWM26/27沿用原值。
+其他女版机构参数仍沿用基础固件，未重新机械标定。
+基线：上眼皮睁眼0°/70°，眉心最大35°，眼球归位84°/150°，最大张嘴103°。
+
+Keil工程：PCA9685_CH15_Test.uvprojx
+参数与动作：Core\Inc\pca9685_board.h、Core\Src\pca9685_board.c
+串口：Core\Src\serial_command.c、Core\Inc\serial_command.h
+编译输出：Objects\PCA9685_CH15_Test.bin 和 .hex
+配套上位机：1应用软件\WeijuFaceWorkbench.exe
+最新烧录结果见烧录记录；本次未运行实机表情演示。
+历史记录中的旧角度不代表当前设置，以Core源码和女版协议.xlsx为准。

@@ -1,0 +1,27 @@
+STM32 ST-LINK CLI v3.6.0.0
+STM32 ST-LINK Command Line Interface
+
+[SWCLK=5]: SWCLK is obsolete. Use SWJCLK instead.
+ST-LINK SN: 53FF6D067180564931130187
+ST-LINK Firmware version: V2J38S7
+Connected via SWD.
+SWD Frequency = 100K.
+Target voltage = 3.3 V
+Connection mode: Connect Under Reset
+Reset mode: Hardware reset
+Device ID: 0x414 
+Device flash Size: 256 Kbytes
+Device family: STM32F10xx High-density
+
+Loading file...
+Flash Programming:
+  File : C:\Users\yjw45\Documents\ChatGPT\3����\female-lowerlip90-20261127\firmware\Objects\PCA9685_CH15_Test.bin
+  Address : 0x08000000
+Memory programming...
+�������������������������������������������������� 0% 0%�������������������������������������������������� 100%
+Reading and verifying device memory...
+�������������������������������������������������� 0% 0%�������������������������������������������������� 100%
+Memory programmed in 8s and 718ms.
+Verification...OK
+Programming Complete.
+

@@ -1,0 +1,19 @@
+{
+  "version": "2026.11.27.1",
+  "binary": "C:\\Users\\yjw45\\Documents\\ChatGPT\\3软件\\female-lowerlip90-20261127\\firmware\\Objects\\PCA9685_CH15_Test.bin",
+  "sha256": "cd6400fb933e6227eca8f1eccb827cfdec41bb7b4fc2b297d14b5b3c6699175d",
+  "probe_serial": "53FF6D067180564931130187",
+  "programmed": true,
+  "readback_verified": true,
+  "application_started": true,
+  "expression_commands_sent": false,
+  "logs": "C:\\Users\\yjw45\\Desktop\\仿生人头\\4_fw\\3pwm\\烧录记录\\20261127-111113-女版下中嘴唇90度",
+  "device_id": "0x414",
+  "flash_bytes": 262144,
+  "connection_mode": "Connect Under Reset",
+  "swd_frequency_khz": 100,
+  "previous_flash_backup": "C:\\Users\\yjw45\\Desktop\\仿生人头\\4_fw\\3pwm\\烧录记录\\20261127-111113-女版下中嘴唇90度\\烧录前板内程序.bin",
+  "readback": "C:\\Users\\yjw45\\Desktop\\仿生人头\\4_fw\\3pwm\\烧录记录\\20261127-111113-女版下中嘴唇90度\\写入后读回.bin",
+  "binary_bytes": 24116,
+  "completed_at": "2026-11-27T11:12:28.803366+08:00"
+}

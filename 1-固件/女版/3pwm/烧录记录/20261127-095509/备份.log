@@ -1,0 +1,25 @@
+STM32 ST-LINK CLI v3.6.0.0
+STM32 ST-LINK Command Line Interface
+
+[SWCLK=5]: SWCLK is obsolete. Use SWJCLK instead.
+ST-LINK SN: 53FF6D067180564931130187
+ST-LINK Firmware version: V2J38S7
+Connected via SWD.
+SWD Frequency = 100K.
+Target voltage = 3.3 V
+Connection mode: Connect Under Reset
+Reset mode: Hardware reset
+Device ID: 0x414 
+Device flash Size: 256 Kbytes
+Device family: STM32F10xx High-density
+
+Dumping memory ...
+Address = 0x08000000
+Memory Size = 0x00040000
+
+�������������������������������������������������� 0%
+ 0%������������������������� 50%������������������������� 100%
+Saving file [C:\Users\yjw45\Desktop\������ͷ\4_fw\3pwm\��¼��¼\20261127-095509\��¼ǰ���ڳ���.bin] ... 
+Dumping memory to C:\Users\yjw45\Desktop\������ͷ\4_fw\3pwm\��¼��¼\20261127-095509\��¼ǰ���ڳ���.bin succeded
+
+

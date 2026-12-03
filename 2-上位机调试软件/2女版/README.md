@@ -7,4 +7,4 @@
 
 女版下中嘴唇 PWM25 上电、归位及联动基准均为 95°，下移为 145°。源码运行：在 Windows 64 位 Python 3.12 环境中进入 `源码` 目录，安装 `requirements.txt`，再执行 `python app.py`。重新打包可在同一目录执行 `pyinstaller --clean --noconfirm WeijuFaceWorkbench.spec`。便携包已包含 Python、Qt 和相机 SDK 运行库；控制板未识别时需安装 CH340 串口驱动。
 
-女版固件工程位于仓库 `codex/female-firmware` 分支的 `1-固件/女版/3pwm`。固件文件已更新，尚未烧录开发板。男版 2pwm 固件不能与这版女版角度混用。
+女版固件工程位于仓库主分支的 [`1-固件/女版/3pwm`](../../1-固件/女版/3pwm/)。固件文件已更新，尚未烧录开发板。男版 2pwm 固件不能与这版女版角度混用。

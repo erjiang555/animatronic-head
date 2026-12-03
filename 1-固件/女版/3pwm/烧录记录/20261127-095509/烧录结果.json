@@ -1,0 +1,20 @@
+{
+  "version": "2026.11.16.1",
+  "project": "C:\\Users\\yjw45\\Desktop\\仿生人头\\4_fw\\3pwm",
+  "binary": "C:\\Users\\yjw45\\Desktop\\仿生人头\\4_fw\\3pwm\\Objects\\PCA9685_CH15_Test.bin",
+  "sha256": "1FC3AF81D244ECBD735B2BF1D067C9FD443E9DDD422C363979D45D7DD048DCFB",
+  "probe_serial": "53FF6D067180564931130187",
+  "connection_mode": "Connect Under Reset",
+  "swd_frequency_khz": 100,
+  "device_id": "0x414",
+  "flash_bytes": 262144,
+  "binary_bytes": 24104,
+  "previous_flash_backup": "C:\\Users\\yjw45\\Desktop\\仿生人头\\4_fw\\3pwm\\烧录记录\\20261127-095509\\烧录前板内程序.bin",
+  "readback": "C:\\Users\\yjw45\\Desktop\\仿生人头\\4_fw\\3pwm\\烧录记录\\20261127-095509\\写入后读回.bin",
+  "programmed": true,
+  "readback_verified": true,
+  "application_started": true,
+  "expression_commands_sent": false,
+  "female_parameters_calibrated": false,
+  "completed_at": "2026-11-27T09:56:24+08:00"
+}
