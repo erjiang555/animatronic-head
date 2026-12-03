@@ -1,0 +1,4 @@
+本目录使用本机已安装的奥比中光官方 Orbbec SDK v2.9.3 Windows x64 运行库。
+原包：D:\work2\4 BLOT\OrbbecSDK_v2.9.3_202607152322_2f6561c_win_x64
+包含 OrbbecSDK.dll、对应配置与扩展DLL。只调用设备枚举及彩色图像采集接口，不执行设备固件更新。
+供应商：Orbbec（奥比中光）。SDK与第三方库权利归各自权利人所有。

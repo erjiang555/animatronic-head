@@ -1,0 +1,20 @@
+{
+  "source": "C:\\Users\\yjw45\\Desktop\\仿生人头\\10图片\\8ee29db7e19981fb4e3e49569ccf6182.jpeg",
+  "sha256": "da873cfed1e168fc725bfeed0ba8dda85f7e6fed5982ed91e036189bf61ea0a4",
+  "original_dimensions": [
+    1080,
+    1080
+  ],
+  "sizes": [
+    16,
+    20,
+    24,
+    32,
+    40,
+    48,
+    64,
+    128,
+    256
+  ],
+  "transform": "Full square image downscaled, no crop"
+}
