@@ -209,12 +209,12 @@ class RobotController(QObject):
             self._fail('控制板报告错误，已停止后续动作；请检查硬件。回执：'+line)
             return
         version=re.fullmatch(r'90 INFO PROTOCOL=2 FW=(\d{8})\.(\d+)',line)
-        if version and tuple(map(int,version.groups())) >= (20261127,1):
+        if version and tuple(map(int,version.groups())) >= (20261203,2):
             self.protocol_verified=True;self.protocol_timer.stop()
             self.connection_changed.emit()
             if not self.busy:self.status.emit('已连接 · 统一协议V2已确认')
         elif line.startswith('90 INFO '):
-            self._fail('控制板需要2026.11.27.1或更新女版固件（下中嘴唇归位90°），未发送动作。');return
+            self._fail('控制板需要2026.12.03.2或更新女版固件（下中嘴唇初始化及归位95°），未发送动作。');return
         if line.startswith('READY '):
             if self.busy:
                 self._fail('动作执行期间控制板重新启动，已停止后续动作；请检查供电并断开重连。')

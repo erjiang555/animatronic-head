@@ -3,11 +3,11 @@ from dataclasses import dataclass
 from decimal import Decimal, InvalidOperation
 import json,re
 
-APP_VERSION='2026.11.27.1'
+APP_VERSION='2026.12.03.2'
 INNER_BROW_MAX_DEGREES=35
 INNER_BROW_MAX_X10=INNER_BROW_MAX_DEGREES*10
 PROTOCOL_LABEL='女版 · 统一协议V2 · 微表情联动'
-PROTOCOL_INFO='90 INFO PROTOCOL=2 FW=20261127.1'
+PROTOCOL_INFO='90 INFO PROTOCOL=2 FW=20261203.2'
 
 def number(value):
     result=format(Decimal(str(value)).normalize(),'f')
@@ -35,7 +35,7 @@ CHANNELS={
     11:('右眉梢',80),12:('左眉梢',0),13:('左颧骨',0),14:('左鼻子',0),
     15:('右颧骨',180),16:('右鼻子',180),17:('上嘴唇①',85),18:('上嘴唇②',95),
     19:('上嘴唇③',90),21:('嘴角上提①',0),22:('嘴角后拉①',0),23:('嘴角上提②',180),24:('嘴角后拉②',180),
-    25:('下嘴唇中间',90),26:('下嘴唇②',175),27:('下嘴唇③',5)}
+    25:('下嘴唇中间',95),26:('下嘴唇②',175),27:('下嘴唇③',5)}
 SPEECH_HOME={c:CHANNELS[c][1] for c in (7,17,18,19,25,26,27)}
 YAWN_HOME={c:home for c,(_,home) in CHANNELS.items() if c not in (14,16)}
 WINK_HOME={c:CHANNELS[c][1] for c in (1,2,3,4,9,10,11,12)}
@@ -69,7 +69,7 @@ def targets_for(code,parameter=None):
         return {21:lift/10,22:pull/10,23:(1800-lift)/10,24:(1800-pull)/10}
     return {10:{},11:{1:0,2:44,3:70,4:64},12:{1:62,2:67,3:28,4:35},21:{9:135,10:30,11:80,12:0},
       23:{9:135,10:30},25:{11:80,12:0},31:{13:0,15:180},32:{14:30,16:155},33:{14:0,16:180},
-      41:{7:7.2},42:{7:7.2},50:{17:115,18:61.7,19:70},51:{17:85,18:95,19:90},60:{25:145,26:135,27:38},61:{25:90,26:175,27:5},
+      41:{7:7.2},42:{7:7.2},50:{17:115,18:61.7,19:70},51:{17:85,18:95,19:90},60:{25:145,26:135,27:38},61:{25:95,26:175,27:5},
       71:{21:0,22:0,23:180,24:180},80:SPEECH_HOME,81:SPEECH_HOME,90:{},91:{},98:{},99:{c:v[1] for c,v in CHANNELS.items()}}[code].copy()
 
 @dataclass(frozen=True)
