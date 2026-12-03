@@ -43,7 +43,7 @@ static const uint8_t lower_lip_channels[PCA9685_LOWER_LIP_CHANNELS] = {
     PCA9685_PWM25_CHANNEL, PCA9685_PWM26_CHANNEL, PCA9685_PWM27_CHANNEL
 };
 static const uint16_t lower_lip_home_us[PCA9685_LOWER_LIP_CHANNELS] = {
-    PCA9685_PWM25_INITIAL_US, PCA9685_PWM26_INITIAL_US, PCA9685_PWM27_INITIAL_US
+    PCA9685_PWM25_HOME_US, PCA9685_PWM26_INITIAL_US, PCA9685_PWM27_INITIAL_US
 };
 static volatile uint32_t * const lower_lip_pulse_caches[PCA9685_LOWER_LIP_CHANNELS] = {
     &g_pca9685_pwm25_pulse_us, &g_pca9685_pwm26_pulse_us, &g_pca9685_pwm27_pulse_us
@@ -1245,7 +1245,7 @@ static HAL_StatusTypeDef InitExtraBoard(void)
                          PCA9685_BOARD_OSC_HZ, PCA9685_BOARD_FREQUENCY_HZ);
     if (status != HAL_OK) { LatchExtraError(status); return status; }
     /* Init has disabled all outputs. CH0/1/2 start at85/95/90 degrees, CH4/5 at0,
-       CH6/7 at180, and CH8/9/10 at5/175/5. Keep these targets enabled. */
+       CH6/7 at180, and CH8/9/10 at95/175/5. Keep these targets enabled. */
     for (i = 0U; i < PCA9685_LOWER_LIP_CHANNELS; ++i) {
         *lower_lip_pulse_caches[i] = 0U;
     }
@@ -1267,9 +1267,10 @@ static HAL_StatusTypeDef InitExtraBoard(void)
         *corner_pulse_caches[i] = corner_home_us[i];
     }
     for (i = 0U; i < PCA9685_LOWER_LIP_CHANNELS; ++i) {
-        status = PCA9685_SetPulseUs(&extra_pca9685, lower_lip_channels[i], lower_lip_home_us[i]);
+        status = PCA9685_SetPulseUs(&extra_pca9685, lower_lip_channels[i],
+                                   i == 0U ? PCA9685_PWM25_INITIAL_US : lower_lip_home_us[i]);
         if (status != HAL_OK) { LatchExtraError(status); return status; }
-        *lower_lip_pulse_caches[i] = lower_lip_home_us[i];
+        *lower_lip_pulse_caches[i] = i == 0U ? PCA9685_PWM25_INITIAL_US : lower_lip_home_us[i];
     }
     return HAL_OK;
 }
@@ -1571,7 +1572,7 @@ static void SpeechPose(uint16_t jaw, uint16_t upper, uint16_t lower, uint16_t ou
     out[1] = (uint16_t)PCA9685_EXTRA_PULSE_US_X10(PCA9685_PWM17_INITIAL_DEG * 10U + upper);
     out[2] = (uint16_t)PCA9685_EXTRA_PULSE_US_X10(PCA9685_PWM18_INITIAL_DEG * 10U - upper);
     out[3] = (uint16_t)PCA9685_EXTRA_PULSE_US_X10(PCA9685_PWM19_INITIAL_DEG * 10U - upper * 2U / 3U);
-    out[4] = (uint16_t)PCA9685_EXTRA_PULSE_US_X10(PCA9685_PWM25_INITIAL_DEG * 10U + lower);
+    out[4] = (uint16_t)PCA9685_EXTRA_PULSE_US_X10(PCA9685_PWM25_HOME_DEG * 10U + lower);
     out[5] = (uint16_t)PCA9685_EXTRA_PULSE_US_X10(PCA9685_PWM26_INITIAL_DEG * 10U - lower);
     out[6] = (uint16_t)PCA9685_EXTRA_PULSE_US_X10(PCA9685_PWM27_INITIAL_DEG * 10U + lower);
 }

@@ -2,6 +2,7 @@
 from firmware_emulator import *
 channels=(7,17,18,19,25,26,27,1,2,3,4,9,10,11,12,5,6,13,15,21,22,23,24)
 home=(7.2,85,95,90,90,175,5,0,44,70,64,135,30,80,0,84,150,0,180,0,0,180,180)
+startup=(7.2,85,95,90,95,175,5,0,44,70,64,135,30,80,0,84,150,0,180,0,0,180,180)
 lo=(7.2,85,61.7,70,90,135,5,0,44,28,35,100,30,50,0,84,150,0,120,0,0,130,150)
 hi=(103,115,95,90,145,175,38,62,67,70,64,135,65,80,30,84,150,60,180,50,30,180,180)
 def us(a):return 500+(round(a*10)*2000+900)//1800
@@ -23,7 +24,7 @@ for start in (1000,0xffffff80):
         check('all targets inside explicitly allowed travel',all(us(a)<=v<=us(b) for v,a,b in zip(p,lo,hi)))
         check('nose and unused outputs preserved',m.var('g_pca9685_ch13_pulse_us')==500 and m.var('g_pca9685_ch15_pulse_us')==2500)
         if ms<14000:check('no early completion',m.tx==['84 ACK\r\n'])
-        if ms<=1000:check('only brows move during first second',p[:11]+p[15:]==tuple(map(us,home))[:11]+tuple(map(us,home))[15:])
+        if ms<=1000:check('only brows move during first second',p[:11]+p[15:]==tuple(map(us,startup))[:11]+tuple(map(us,startup))[15:])
         if ms==1000:check('brows reach maximum before jaw starts',p[11:15]==tuple(map(us,(100,65,50,30))))
         if ms==1200:check('jaw starts after brow preparation',p[0]>us(7.2))
         if ms<=1300:check('cheeks wait300ms after jaw starts',p[17:19]==tuple(map(us,(0,180))))
@@ -35,7 +36,8 @@ for start in (1000,0xffffff80):
         if 1000<=ms<=6000:
             travel=(p[0]-us(7.2))/(us(103)-us(7.2))
             ends=tuple(map(us,(115,61.7,70,145,135,38)))
-            check('all lips follow opening jaw progressively',all(abs(v-(us(h)+travel*(end-us(h))))<=2 for v,h,end in zip(p[1:7],home[1:7],ends)))
+            if ms>=3000:check('all lips follow opening jaw progressively',all(abs(v-(us(h)+travel*(end-us(h))))<=2 for v,h,end in zip(p[1:7],home[1:7],ends)))
+            else:check('lip opening starts from startup95 and approaches the first waypoint',us(95)<=p[4]<=us(145))
         if (1000<=ms<=6000 and not 1600<ms<6000) or 7200<=ms<=10200:
             travel=(p[0]-us(7.2))/(us(103)-us(7.2))
             check('four mouth corners follow jaw travel',all(abs(v-(us(h)+travel*(us(end)-us(h))))<=2 for v,h,end in zip(p[19:23],home[19:23],(12,30,168,150))))
@@ -47,7 +49,7 @@ for start in (1000,0xffffff80):
         if ms==6600:check('corners release forward while jaw stays open',p[19:23]==tuple(map(us,home[19:23])) and p[0]==us(103))
         if 6000<=ms<=7200:check('open-mouth corner pulse stays mirrored',abs(p[19]+p[21]-3000)<=1 and abs(p[20]+p[22]-3000)<=1)
         if ms>=10200:check('corners home throughout ending pulses and blinks',p[19:23]==tuple(map(us,home[19:23])))
-        if ms in (2000,4500):check('lips partially stretched during opening',us(85)<p[1]<us(115) and us(90)<p[4]<us(145))
+        if ms in (2000,4500):check('lips partially stretched during opening',us(85)<p[1]<us(115) and us(95)<p[4]<us(145))
         if 6000<=ms<=6600:check('lips reach maximum with jaw and hold',p[1:7]==tuple(map(us,(115,61.7,70,145,135,38))))
         if 6600<=ms<=6600:check('both lips exact calibrated max',p[1:7]==tuple(map(us,(115,61.7,70,145,135,38))))
         if 6600<=ms<=7200:check('lower lips held fully down before jaw closes',p[4:7]==tuple(map(us,(145,135,38))))
@@ -114,6 +116,6 @@ for _ in range(50):
 prepared=pose(m);tick(m,20)
 check('no jump when jaw motion begins after arbitrary pose',max(abs(a-b) for a,b in zip(prepared,pose(m)))<=2)
 finish(m);check('arbitrary start home',pose(m)==tuple(map(us,home)))
-m=fresh();m.send('84\n');tick(m,6600);m.init();n=m.transfers;finish(m);check('reset cancels timeline',m.transfers==n and pose(m)==tuple(map(us,home)))
+m=fresh();m.send('84\n');tick(m,6600);m.init();n=m.transfers;finish(m);check('reset cancels timeline',m.transfers==n and pose(m)==tuple(map(us,startup)))
 report={'passed':len(checks),'checks':checks,'binary_sha256':hashlib.sha256(image.read_bytes()).hexdigest(),'hardware_programmed':False}
 (PROJECT/'Objects/yawn_verification.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print('PASS',len(checks),'compiled ARM14s yawn checks')

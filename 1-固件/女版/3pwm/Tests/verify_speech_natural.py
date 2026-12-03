@@ -3,13 +3,14 @@ from firmware_emulator import *
 
 CHANNELS=(7,17,18,19,25,26,27)
 HOME=(580,1444,1556,1500,1500,2444,556)
+STARTUP=(580,1444,1556,1500,1556,2444,556)
 BOUNDS=((700,967),(1444,1556),(1444,1556),(1427,1500),(1500,1589),(2356,2444),(556,644))
 def pose(m):return (m.var('g_pca9685_ch6_pulse_us'),)+tuple(m.var(f'g_pca9685_pwm{c}_pulse_us') for c in CHANNELS[1:])
 def tick(m,ms):m.service(ms);m.call('SerialCommand_ReportCompletions')
 def other(m):return tuple(m.channel(c) for c in range(16) if c!=6),tuple(bytes(m.extra_regs[6+4*c:10+4*c]) for c in range(16) if c not in (0,1,2,8,9,10))
 for start in (1000,0xffffff00):
     m=fresh();m.now=start;base=other(m);samples=[pose(m)];m.send('80\n')
-    check('speech start ACK '+str(start),m.tx==['80 ACK\r\n'] and samples[0]==HOME)
+    check('speech start ACK '+str(start),m.tx==['80 ACK\r\n'] and samples[0]==STARTUP)
     for ms in range(20,20001,20):
         tick(m,20);p=pose(m);samples.append(p)
         check('unrelated channels unchanged '+str((start,ms)),other(m)==base)

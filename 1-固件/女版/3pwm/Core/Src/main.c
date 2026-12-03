@@ -11,7 +11,7 @@ int main(void)
     if (SystemClock_Config() != HAL_OK) { Error_Handler(2U); }
     if (SerialCommand_Init() != HAL_OK) { Error_Handler(3U); }
     if (PCA9685_BoardInit() == HAL_OK) {
-        SerialCommand_Reply("READY PROTOCOL=2 FW=20261127.1\r\n");
+        SerialCommand_Reply("READY PROTOCOL=2 FW=20261203.1\r\n");
         if (g_pca9685_extra_status != HAL_OK) { SerialCommand_Reply("00 ERROR EXTRA INIT ADDR=0x41\r\n"); }
     } else { SerialCommand_Reply("00 ERROR PRIMARY INIT ADDR=0x40\r\n"); }
     while (1) {
